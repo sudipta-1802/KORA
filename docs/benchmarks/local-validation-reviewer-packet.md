@@ -275,3 +275,23 @@ See the [real provider adapter design](real-provider-adapter-design.md) for the 
 - `validation_fail_count`: The number of routed requests that failed their expected validation checks.
 - `error_count`: The number of requests that produced execution errors during validation.
 - `fallback_count`: The number of requests that required fallback behavior after the primary route could not complete successfully.
+
+### Example is not listed
+
+If an expected example does not appear when running:
+
+```bash
+python3 -m kora examples list
+```
+
+Check that you are on the latest main branch and that your local checkout is up to date.
+
+Recommended checks:
+
+```bash
+git status --short --branch
+git pull
+python3 -m kora examples list
+```
+
+If the example is still missing, include the command output when opening an issue.
